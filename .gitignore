@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# Machine Learning specific
+*.pkl
+*.joblib
+*.h5
+*.tf
+*.onnx
+*.pt
+models/ # If models are large and trained locally, consider ignoring them
+data/ # If raw data is large or sensitive, consider ignoring it
+notebooks/.ipynb_checkpoints/
+.DS_Store # macOS specific
+
+# FastAPI / Web specific
+.env # Environment variables, especially secrets
+logs/
+*.log
+tmp/
+uploads/ # If user uploads are stored locally
+
+# IDE specific
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Other common
+Thumbs.db # Windows specific
